@@ -1,5 +1,5 @@
 /* Painter Hotline field estimator: proposal snapshot, HTML view, PDF and office delivery (v2).
-   Shared by /estimator/ (salesperson) and /proposal/ (client view of a sent proposal). */
+   Shared by /estimator/ (staff) and /proposal/ (client view of a sent proposal). */
 (function (root) {
   "use strict";
   var D = {};

@@ -155,7 +155,7 @@
       if (a.mode !== "flat") {
         h.push('<div class="incl" role="group" aria-label="Surfaces to paint">' + chk("Walls", 'data-inc="walls"', a.include.walls !== false) + chk("Ceiling", 'data-inc="ceiling"', a.include.ceiling !== false) + chk("Baseboard", 'data-inc="baseboard"', a.include.baseboard !== false) + '</div>');
         h.push('<p class="geo" data-geo></p>');
-      } else h.push('<p class="hint">Flat price covers walls, ceiling and baseboards. Add doors, closets and repairs below.</p>');
+      } else h.push('<p class="hint">The room price already includes walls, ceiling and baseboards. Doors, closets and wall repairs are added separately below.</p>');
       h.push('<details class="more"><summary>Doors, trim and closets</summary><div class="grid">' +
         field("Flat doors", A("doorsFlat"), v("doorsFlat"), { hint: "both sides" }) + field("Panel doors", A("doorsPanel"), v("doorsPanel"), { hint: "both sides" }) + field("Door frames", A("doorFrames"), v("doorFrames"), { hint: "sides" }) +
         field("French door sides", A("doorsFrench"), v("doorsFrench")) + field("Windows (sash, sill)", A("windowTrim"), v("windowTrim")) + field("Casing LF", A("casingLF"), v("casingLF")) +
@@ -165,7 +165,7 @@
         field("Small patches", A("repairSmall"), v("repairSmall"), { hint: "up to 4 in." }) + field("Medium repairs", A("repairMedium"), v("repairMedium"), { hint: "4-12 in." }) + field("Large repairs", A("repairLarge"), v("repairLarge"), { hint: "to 2x2 ft" }) +
         field("Texture matches", A("textureMatch"), v("textureMatch")) + field("Stain-block primer sq ft", A("primeSqft"), v("primeSqft")) + field("Wallpaper removal sq ft", A("wallpaperSqft"), v("wallpaperSqft")) +
         field("Skim coat sq ft", A("skimSqft"), v("skimSqft")) + field("Popcorn paint-only sq ft", A("popcornPaintSqft"), v("popcornPaintSqft"), { hint: "uncheck Ceiling" }) + field("Popcorn removal sq ft", A("popcornSqft"), v("popcornSqft"), { hint: "after asbestos test" }) +
-        '</div><p class="hint">Nail pops and dings are included with prep.</p></details>');
+        '</div><p class="hint">Small nail pops and dings are part of normal prep.</p></details>');
       h.push('<div class="grid">' + sel("Prep level", A("prep"), prepOpts(), a.prep) + sel("Furniture", A("furniture"), Object.keys(P.conditions.furniture).map(function (k) { return [k, P.conditions.furnitureLabels[k] || k]; }), a.furniture) + '</div>');
       h.push('<div class="incl">' + chk("Color change: extra coat (dark to light, bold reds/yellows)", A("colorChange"), a.colorChange) + chk("Full furniture move-out and reset", A("furnitureMove"), a.furnitureMove) +
         (a.mode === "flat" ? "" : chk("High ceiling / tall walls", A("highCeiling"), a.highCeiling === true, "auto over " + P.geometry.highCeilingFt + " ft") + chk("Stairwell / two-story wall", A("stairwell"), a.stairwell)) + '</div>');
@@ -191,7 +191,7 @@
       h.push('<div class="incl">' + chk("Big color change (dark to light)", A("colorChange"), a.colorChange) + '</div>');
     } else if (a.type === "deck") {
       h.push('<div class="grid">' + field("Floor sq ft", A("floorSqft"), v("floorSqft")) + field("Railing LF", A("railingLF"), v("railingLF")) + field("Steps", A("stairs"), v("stairs")) +
-        sel("Prep level", A("prep"), prepOpts(), a.prep) + '</div><p class="hint">Clean, brighten and 2 coats of stain. Horizontal surfaces carry a 1-year warranty.</p>');
+        sel("Prep level", A("prep"), prepOpts(), a.prep) + '</div><p class="hint">Includes cleaning, brightening and two coats of stain. Horizontal surfaces such as deck boards carry a 1-year warranty.</p>');
     } else if (a.type === "fence") {
       h.push('<div class="grid">' + field("Length (LF)", A("lengthLF"), v("lengthLF")) + sel("Style", A("fenceStyle"), [["privacy", "6 ft privacy"], ["picket", "Picket / split rail"]], a.fenceStyle) +
         sel("Sides", A("fenceSides"), [["1", "One side"], ["2", "Both sides"]], a.fenceSides) + sel("Prep level", A("prep"), prepOpts(), a.prep) + '</div>');
@@ -256,7 +256,7 @@
     }).join("");
     var promo = P.promo ? '<div class="promo-box">' + chk("<b>" + esc(P.promo.label) + "</b>", 'data-b="project.promo"', p.promo && promoLive(), esc(P.promo.detail)) + '<p class="promo-eff" id="promo-eff"></p>' + (promoLive() ? "" : '<p class="hint">This promo ended ' + esc(D.fmtDate(P.promo.endsISO)) + '.</p>') + '</div>' : "";
     $("#step3").innerHTML =
-      '<h2>Options</h2><p class="hint">Present Best first, then Better. Tap a column to select it for the proposal.</p>' +
+      '<h2>Options</h2><p class="hint">Three scopes of work, side by side. Tap a column to put it in the proposal.</p>' +
       '<div class="opts" id="opts" role="radiogroup" aria-label="Choose the option for the proposal"></div>' + promo +
       '<h3>Add-ons</h3><div class="addons">' + addons + '</div>' +
       '<div class="grid">' + field("Courtesy discount ($)", 'data-b="project.courtesy"', p.courtesy, { hint: "off every option" }) + '</div>' +
@@ -306,7 +306,7 @@
     $("#step4").innerHTML = '<h2>Proposal and signature</h2><div id="preview" class="preview"></div>' +
       '<section class="signbox" aria-labelledby="sig-h"><h3 id="sig-h">Customer approval</h3><div class="grid">' +
       field("Signer name", 'data-b="sign.name"', s.name, { type: "text", extra: ' autocomplete="name"' }) + field("Date", 'data-b="sign.date"', s.date, { type: "date" }) + '</div>' +
-      '<p class="hint">Sign with a finger or stylus inside the box.</p><canvas id="pad" class="pad" width="900" height="260" role="img" aria-label="Signature area"></canvas>' +
+      '<p class="hint">The customer signs inside the box with a finger or stylus.</p><canvas id="pad" class="pad" width="900" height="260" role="img" aria-label="Signature area"></canvas>' +
       '<div class="row"><button type="button" class="btn btn-line sm" id="padclear">Clear signature</button></div>' +
       chk("I agree to sign this proposal electronically, and that my electronic signature has the same effect as signing on paper.", 'data-b="sign.consent"', s.consent) +
       '</section><div class="actions">' +
