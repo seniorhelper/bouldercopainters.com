@@ -50,7 +50,7 @@
       notes: (est.project && est.project.notes) || "",
       selected: (est.project && est.project.selected) || "better",
       tiers: tiers, areas: areas.filter(function (a) { return a.lines.length; }),
-      promo: R.promoOn ? { detail: P.promo.detail, label: P.promo.label, ends: P.promo.endsISO } : null,
+      promo: R.promoOn ? { detail: P.promo.detail, label: P.promo.label, ends: P.promo.endsISO } : (P.promo && P.promo.textOnly ? { detail: P.promo.detail.replace(/\.$/, ""), label: P.promo.label } : null),
       lead: R.leadOn ? P.leadSafe.label : "",
       zone: R.zone && R.zone.label && (R.zone.pct || R.zone.flat) ? R.zone.label : "",
       warranty: P.proposal.warranty, terms: P.proposal.terms, priceBook: P.version

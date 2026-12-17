@@ -171,7 +171,7 @@
 
   function promoActive(P, est, today) {
     var pr = P.promo;
-    if (!pr || !est.project || !est.project.promo) return false;
+    if (!pr || pr.textOnly || !(pr.pctLabor > 0) || !est.project || !est.project.promo) return false;
     var now = today ? new Date(today) : new Date();
     return now.getTime() <= new Date(pr.endsISO + "T23:59:59-07:00").getTime();
   }
@@ -210,7 +210,7 @@
     base = splitPatches(base);
 
     var promoOn = promoActive(P, est, opts.today);
-    if (proj.promo && !promoOn && P.promo) warn.push("The promo ended " + P.promo.endsISO + " and was not applied.");
+    if (proj.promo && !promoOn && P.promo && !P.promo.textOnly) warn.push("The promo ended " + P.promo.endsISO + " and was not applied.");
     var zone = pick(P.zones, proj.zone || "metro", "metro") || {};
     var courtesy = num(proj.courtesy, 1e7, warn, "Courtesy discount");
     var cm = P.costModel;

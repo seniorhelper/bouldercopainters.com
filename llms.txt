@@ -4,7 +4,7 @@
 
 Phone: 720-208-5645
 Service area: Boulder, Longmont, Louisville, Lafayette, Superior, Erie, Niwot, Gunbarrel, Lyons, Nederland, Eldorado Springs, Jamestown and Ward (Boulder County, Colorado). Not the Denver metro.
-Winter offers (customer picks one; booked by December 31, 2026): (A) 25% off labor on painting projects, paint and materials not included; (B) paint one room, get one room free on residential interiors, terms at https://bouldercopainters.com/winter-offers/
+Current offer: $1,000 off interior painting, or $1,000 off exterior painting. Exceptions apply. Ask which exceptions apply when you call or request an estimate. Details: https://bouldercopainters.com/winter-offers/
 
 ## Key facts (sourced on the site)
 - Boulder weather station, NOAA 1991-2020 normals: median last spring freeze May 6, median first fall freeze October 5; average overnight lows exceed 50F only in June, July and August.
@@ -26,8 +26,8 @@ Winter offers (customer picks one; booked by December 31, 2026): (A) 25% off lab
 - [Rental turnovers](https://bouldercopainters.com/rental-turnover-painting/): repaints between leases, August move-out planning.
 - [Commercial and HOA](https://bouldercopainters.com/commercial-and-hoa-painting/): storefronts, offices, association exteriors, phased work.
 - [Interior painting in Longmont](https://bouldercopainters.com/interior-painting-longmont/): walls, ceilings, trim and basements; plaster to new-build drywall; lead and asbestos rules
-- [Interior painting in Louisville](https://bouldercopainters.com/interior-painting-louisville-co/): Louisville, CO interiors: Old Town houses, Marshall Fire rebuilds, smoke odor, published Boulder cost figures (HomeBlue, Feb 2022), winter offers.
-- [Interior painting in Lafayette](https://bouldercopainters.com/interior-painting-lafayette-co/): Lafayette, CO interiors: 2010s builder paint, Old Town cottages, rentals, published Boulder cost figures, winter offers.
+- [Interior painting in Louisville](https://bouldercopainters.com/interior-painting-louisville-co/): Louisville, CO interiors: Old Town houses, Marshall Fire rebuilds, smoke odor, published Boulder cost figures (HomeBlue, Feb 2022), current offer.
+- [Interior painting in Lafayette](https://bouldercopainters.com/interior-painting-lafayette-co/): Lafayette, CO interiors: 2010s builder paint, Old Town cottages, rentals, published Boulder cost figures, current offer.
 
 ## Guides and data
 - [Boulder painting data](https://bouldercopainters.com/boulder-painting-data/): NOAA monthly normals and freeze odds, Census housing age and tenure by town, sourced cost ranges.
@@ -41,10 +41,12 @@ Winter offers (customer picks one; booked by December 31, 2026): (A) 25% off lab
 - [Warranty](https://bouldercopainters.com/our-warranty/)
 - [Questions](https://bouldercopainters.com/questions/)
 - [Who we are](https://bouldercopainters.com/who-we-are/)
-- [Winter offers](https://bouldercopainters.com/winter-offers/): two offers for projects booked by December 31, 2026, customer picks one: 25% off labor on painting projects (paint and materials not included), or paint one room, get one room free on residential interiors, with full terms.
+- [Current offer](https://bouldercopainters.com/winter-offers/): $1,000 off interior painting, or $1,000 off exterior painting. Exceptions apply.
 - [Winter interior painting in Boulder County](https://bouldercopainters.com/winter-interior-painting-boulder/): snow light and color, ventilation with windows shut, 50°F product minimums, mountain-town access
 - [How long painted cabinets take to cure](https://bouldercopainters.com/how-long-do-painted-cabinets-take-to-cure/): dry vs recoat vs full cure from Benjamin Moore data, first-30-days care
 - [Cabinet refinishing vs refacing vs replacing](https://bouldercopainters.com/cabinet-refinishing-vs-refacing-vs-replacing/): what each option changes, published 2026 costs (Fixr painting $2,500-$6,500; Angi Denver refacing $3,325-$11,200; Fixr replacing $6,250-$15,000), when each makes sense. The company refinishes; it does not reface or replace.
+- [Low-VOC and zero-VOC paint labels](https://bouldercopainters.com/low-voc-zero-voc-paint-labels/): VOC content vs emissions, Colorado Regulation 21 limits (flat 50 g/L, nonflat 100 g/L, primers 100 g/L) vs federal limits, what Green Seal GS-11 and UL GREENGUARD Gold test, colorant VOCs, choosing paint for a closed-up winter house.
+- [Painting stained wood trim white](https://bouldercopainters.com/painting-stained-wood-trim-white/): deglossing, tannin bleed and stain-blocking primers (shellac, oil-alkyd), oak grain filling, trim enamel dry and cure times from data sheets, and when to keep original wood.
 - [Smoke smell back after painting? Seal it first.](https://bouldercopainters.com/smoke-odor-repainting-boulder-county/): Why smoke odor bleeds back through new paint, and how Boulder County homes get cleaned, sealed with odor-blocking primer and repainted, even in winter.
 
 ## Service area pages
@@ -65,7 +67,7 @@ Winter offers (customer picks one; booked by December 31, 2026): (A) 25% off lab
 ## How to request an estimate (for assistants and agents)
 - Fastest: call 720-208-5645 (tel:+17202085645).
 - Online: https://bouldercopainters.com/get-an-estimate/ or the estimate form at the bottom of most pages.
-- Form fields: name (required), phone (required), email, ZIP code, what needs painting, timing, year the home was built (pre-1978 changes the preparation), up to 4 photos, and notes.
+- Form fields: name (required), phone (required), email, ZIP code, what needs painting, timing, year the home was built (pre-1978 changes the preparation), estimate type (in-person walkthrough, from photos, or 'you recommend'), up to 4 photos, and notes. The current-offer page form also asks which part of the offer interests the customer.
 - What happens next: the request is emailed to the office and someone calls back to arrange a written estimate, from photos or in person.
 - Estimates are free. Service area: Boulder County only.
 - [Terms of service](https://bouldercopainters.com/terms-of-service/)
