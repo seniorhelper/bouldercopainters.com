@@ -57,6 +57,7 @@
 
   var css = document.createElement('style');
   css.textContent = [
+    '.fl-foot .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}',
     '.fl-launch{position:fixed;right:16px;bottom:16px;z-index:980;display:flex;flex-direction:column;align-items:flex-end;gap:4px;pointer-events:none}.fl-launch>*{pointer-events:auto}',
     '.fl-btn{width:148px;height:170px;background:none;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 10px 20px rgba(7,51,111,.32));transition:transform .2s}',
     '.fl-btn:hover{transform:translateY(-4px) rotate(-2deg)}',
@@ -258,11 +259,11 @@
 
   function greet() {
     started = true;
-    say('Hey! I am <strong>Flat</strong>, the four-inch brush around here. I can do three things well: run a <strong>quick quote</strong> in about ninety seconds, get a painter to <strong>call you back</strong> in a window you pick, or just answer what you actually want to know before anybody talks price. Where do you want to start?');
+    say('Hi, I am <strong>Flat</strong>, the four-inch brush around here. I can work up a <strong>quick quote</strong>, set a time for a painter to <strong>call you</strong>, or just answer a question about painting in Boulder County. Where should we start?');
     opts([{ label: 'Quick quote', hot: true, fn: startQuote },
           { label: 'Call me back', fn: startCallback },
           { label: 'What makes you different?', fn: whyUs },
-          { label: 'I have a question first', fn: function () { say('Ask away. Cost, timing, prep, warranty, towns we cover, anything.'); } }]);
+          { label: 'I have a question first', fn: function () { say('Sure. Ask about cost, timing, low-VOC paint, older homes, or whether we come up your canyon.'); } }]);
   }
 
   /* ---------- value building ---------- */
@@ -270,13 +271,13 @@
     log.push('Visitor asked why Boulder CO Painters');
     say('Short version, and none of it is hard to verify.');
     setTimeout(function () {
-      say('<strong>Specialized crews.</strong> Exterior, interior, cabinets and commercial are different skills. You get the crew that does your kind of work every day, not whoever was free.');
+      say('<strong>Crews by trade.</strong> Interiors, exteriors, cabinets and commercial each have their own people. Whoever paints your place does that work every day.');
     }, 350);
     setTimeout(function () {
-      say('<strong>20+ years in Colorado.</strong> Which mostly means we know what fails here: south walls chalking, sprinklers soaking the bottom courses, caulk joints opening over the freeze-thaw season.');
+      say('<strong>20+ years painting Colorado.</strong> In Boulder County that means strong sun at altitude, a lot of older wood, and homes where the wrong prep shows fast.');
     }, 900);
     setTimeout(function () {
-      say('<strong>A dedicated project manager</strong> so one person owns your project, <strong>full insurance</strong> with the certificate in your file, and a <strong>5-year workmanship warranty</strong> in writing.');
+      say('<strong>Full insurance</strong>, and a <strong>5-year workmanship warranty</strong> written into the proposal.');
       opts([
         { label: 'What does doing it twice cost?', fn: twiceCost },
         { label: 'Run a quick quote', hot: true, fn: startQuote },
@@ -285,9 +286,9 @@
     }, 1500);
   }
   function twiceCost() {
-    say('Here is the math nobody enjoys. A cheap repaint that skips washing, scraping and priming usually looks fine through the first season. By the second or third Colorado winter the trim is peeling and the south wall is chalking.');
+    say('Here is where cheap paint jobs go wrong. The savings come out of the prep: the wash, the scrape, the caulk, the primer. Fresh paint hides that for a season. Sun and freeze-thaw find it after that.');
     setTimeout(function () {
-      say('Now the next painter has to <strong>remove</strong> the failed coating before they can start, which is work nobody paid for the first time. So you pay for the cheap job, the removal, and then the job done correctly. That is why our preparation is itemized in writing instead of hidden in a lump sum.');
+      say('Fixing it means <strong>stripping</strong> what failed first, so the second job costs more than a proper first one. Our proposals list the prep step by step for that reason.');
       opts([
         { label: 'Makes sense, price my project', hot: true, fn: startQuote },
         { label: 'What is in your prep?', fn: function () { say(lookup('prep') || ''); menu(); } },
@@ -427,7 +428,7 @@
       '<span class="ln"><span>Ticket</span><span>' + Q.ticket + '</span></span>' +
       '<small>I will not guess at a dollar figure for a house I have not seen. ' + ref + ' Your written estimate is priced on the actual surfaces. Our current offer is $1,000 off interior painting, or $1,000 off exterior painting; exceptions apply.</small></div>');
     if (Q.visit) {
-      say('Heads up: what you described is worth <strong>seeing in person</strong>. Peeling, water damage, failing finishes and commercial access all change the prep plan, and the visit is free either way.');
+      say('From what you describe, this one deserves an <strong>in-person look</strong>. Peeling paint, water damage or tricky access change the prep. The visit is free.');
       answers.recommendation = 'Site visit recommended';
     } else {
       answers.recommendation = 'Photo quote suitable';
@@ -436,8 +437,8 @@
       say('One honest question before I take your details: if the written proposal comes back at a number that works for you, with the preparation spelled out and your dates confirmed, is that something you would be ready to move forward on?');
       opts([
         { label: 'Yes, if the details are right', hot: true, fn: function () { answers.intent = 'Ready to move forward if details fit'; collect('quote'); } },
-        { label: 'Maybe, I want to compare', fn: function () { answers.intent = 'Comparing options'; say('Smart. When you compare, look at four lines: the preparation, the exact product and sheen, the number of coats, and the warranty. A lower number is almost always one of those four being smaller. Let me get you the written version so you have something real to compare.'); collect('quote'); } },
-        { label: 'Just gathering information', fn: function () { answers.intent = 'Information gathering'; say('No pressure at all. I will still get you the written scope so you have a real benchmark whenever you are ready.'); collect('quote'); } }
+        { label: 'Maybe, I want to compare', fn: function () { answers.intent = 'Comparing options'; say('That makes sense. Compare every bid on prep, the named product and sheen, the coat count, and the warranty terms. A cheaper bid nearly always trims one of them. I will send ours in writing so you have it side by side.'); collect('quote'); } },
+        { label: 'Just gathering information', fn: function () { answers.intent = 'Information gathering'; say('No problem. I will still send the written scope so you have something solid to plan around.'); collect('quote'); } }
       ]);
     }, 700);
   }
