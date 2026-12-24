@@ -1,6 +1,6 @@
 /* Lead source tagging. Invisible to visitors.
    Remembers how a visitor first arrived (landing page, referrer, UTM tags, Google Ads click id)
-   and adds those details to every quote request emailed through FormSubmit, so each lead
+   and adds those details to every quote request emailed through our lead server, so each lead
    shows which page and campaign produced it. Nothing is sent anywhere else. */
 (function () {
   "use strict";
