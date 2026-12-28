@@ -37,6 +37,8 @@ Current offer: $1,000 off interior painting, or $1,000 off exterior painting. Ex
 - [Season and altitude](https://bouldercopainters.com/painting-season-and-altitude/)
 - [How long stain lasts on wood siding](https://bouldercopainters.com/how-long-does-siding-stain-last/): USDA Wood Handbook Table 16-2 for cedar and pine siding, what shortens finish life in Boulder County, and a refinish-year calculator.
 - [Color guide](https://bouldercopainters.com/boulder-color-guide/)
+- [Paint visualizer](https://bouldercopainters.com/boulder-color-guide/#visualizer): free browser tool that previews paint colors on your own photo; the photo stays on the device unless attached to an estimate request.
+- [Stucco painting in Boulder](https://bouldercopainters.com/stucco-painting-boulder/): which cracks to repair first, acrylic vs elastomeric, primer for new patches, timing.
 - [Paint sheen guide](https://bouldercopainters.com/paint-sheen-guide/)
 - [Warranty](https://bouldercopainters.com/our-warranty/)
 - [Questions](https://bouldercopainters.com/questions/)
